@@ -307,7 +307,7 @@ footer{background:#e2e7ee}
       </ul></div></div></section>
 <section id="camere"><div class="wrap">
   <h2 data-i18n="rooms.h">Tre camere, ognuna con il suo carattere</h2>
-  <div class="cards3"><article class="rc"><div class="ph" data-photo="soppalco"></div><div class="body"><h3 data-i18n="r1.t">Camera Soppalco</h3><ul class="rl"><li data-i18n="r1.a">Fino a 3 persone</li><li data-i18n="r1.b">Un letto matrimoniale alla francese e un letto singolo sul soppalco</li><li data-i18n="r1.c">Vista sulla città</li></ul><a class="link-wa" href="#prenota" data-room="soppalco" data-i18n="rooms.ask">Chiedi disponibilità</a></div></article><article class="rc"><div class="ph" data-photo="citta"></div><div class="body"><h3 data-i18n="r2.t">Camera Città</h3><ul class="rl"><li data-i18n="r2.a">Fino a 2 persone</li><li data-i18n="r2.b">Letto matrimoniale alla francese</li><li data-i18n="r2.c">Vista sulla città</li></ul><a class="link-wa" href="#prenota" data-room="citta" data-i18n="rooms.ask">Chiedi disponibilità</a></div></article><article class="rc"><div class="ph" data-photo="cortile"></div><div class="body"><h3 data-i18n="r3.t">Camera Cortile</h3><ul class="rl"><li data-i18n="r3.a">Fino a 2 persone</li><li data-i18n="r3.b">Letto matrimoniale alla francese</li><li data-i18n="r3.c">Affaccio silenzioso sul cortile interno</li></ul><a class="link-wa" href="#prenota" data-room="cortile" data-i18n="rooms.ask">Chiedi disponibilità</a></div></article></div>
+  <div class="cards3"><article class="rc"><div class="ph" data-photo="soppalco"></div><div class="body"><h3 data-i18n="r1.t">Camera Costaccia</h3><ul class="rl"><li data-i18n="r1.a">Fino a 3 persone</li><li data-i18n="r1.b">Un letto matrimoniale alla francese e un letto singolo sul soppalco</li><li data-i18n="r1.c">Vista sulla città</li></ul><a class="link-wa" href="#prenota" data-room="soppalco" data-i18n="rooms.ask">Chiedi disponibilità</a></div></article><article class="rc"><div class="ph" data-photo="citta"></div><div class="body"><h3 data-i18n="r2.t">Camera Galluzza</h3><ul class="rl"><li data-i18n="r2.a">Fino a 2 persone</li><li data-i18n="r2.b">Letto matrimoniale alla francese</li><li data-i18n="r2.c">Vista sulla città</li></ul><a class="link-wa" href="#prenota" data-room="citta" data-i18n="rooms.ask">Chiedi disponibilità</a></div></article><article class="rc"><div class="ph" data-photo="cortile"></div><div class="body"><h3 data-i18n="r3.t">Camera Santa Caterina</h3><ul class="rl"><li data-i18n="r3.a">Fino a 2 persone</li><li data-i18n="r3.b">Letto matrimoniale alla francese</li><li data-i18n="r3.c">Affaccio silenzioso sul cortile interno</li></ul><a class="link-wa" href="#prenota" data-room="cortile" data-i18n="rooms.ask">Chiedi disponibilità</a></div></article></div>
 </div></section>
 <section class="book" id="prenota"><div class="wrap grid"><div><h2 data-i18n="book.h">Prenota scrivendoci su WhatsApp</h2>
 <p style="margin-top:18px" data-i18n="book.p1">Scegli date e camera: prepariamo noi il messaggio, tu devi solo inviarlo. Rispondiamo di persona con disponibilità e prezzo.</p>
@@ -317,9 +317,9 @@ footer{background:#e2e7ee}
       <div><label for="guests" data-i18n="form.guests">Ospiti</label><select id="guests"><option>1</option><option selected>2</option><option>3</option></select></div>
       <div><label for="room" data-i18n="form.room">Camera</label><select id="room">
         <option value="any" data-i18n="form.any">Nessuna preferenza</option>
-        <option value="soppalco" data-i18n="r1.t">Camera Soppalco</option>
-        <option value="citta" data-i18n="r2.t">Camera Città</option>
-        <option value="cortile" data-i18n="r3.t">Camera Cortile</option></select><div class="err" id="e-room" role="alert"></div></div>
+        <option value="soppalco" data-i18n="r1.t">Camera Costaccia</option>
+        <option value="citta" data-i18n="r2.t">Camera Galluzza</option>
+        <option value="cortile" data-i18n="r3.t">Camera Santa Caterina</option></select><div class="err" id="e-room" role="alert"></div></div>
       <div class="full"><button class="cta" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/></svg><span data-i18n="form.send">Apri WhatsApp con il messaggio</span></button></div>
       <p class="fine full" data-i18n="form.fine">Arrivo dalle 14 alle 18, partenza entro le 10:30. Il modulo non salva nulla: compone solo il testo del messaggio.</p>
     </form></div></section>
@@ -423,9 +423,9 @@ footer{background:#e2e7ee}
   var B = "https://cf.bstatic.com/xdata/images/hotel/max1024x768/";
   var PHOTOS = {
     hero:      [B + "947053999.jpg?k=a37813dfa0efea68f09db4a5e05df027679ebb839f9794b9dcd535adc2e409b6", "Camera con letto verde, pareti arancioni e la scala del soppalco"],
-    soppalco:  [B + "947053985.jpg?k=0db7cb07c27299e6884b94941a5b79bb9b50fb65e885846cfc31107ec4675e65", "Camera Soppalco: letto matrimoniale e pareti arancioni"],
-    citta:     [B + "947054349.jpg?k=9aeac4c0880ce826684054d102489bbce86073b8067e16f424ff933d3cb036b8", "Camera Città: letto con coperta blu e maioliche alle pareti"],
-    cortile:   [B + "947054541.jpg?k=bfda2403f49867fc46ef3becc4a23487dfd7ad22bc2644abf9f3093e73577115", "Camera Cortile"],
+    soppalco:  [B + "947053985.jpg?k=0db7cb07c27299e6884b94941a5b79bb9b50fb65e885846cfc31107ec4675e65", "Camera Costaccia: letto matrimoniale e pareti arancioni"],
+    citta:     [B + "947054349.jpg?k=9aeac4c0880ce826684054d102489bbce86073b8067e16f424ff933d3cb036b8", "Camera Galluzza: letto con coperta blu e maioliche alle pareti"],
+    cortile:   [B + "947054541.jpg?k=bfda2403f49867fc46ef3becc4a23487dfd7ad22bc2644abf9f3093e73577115", "Camera Santa Caterina"],
     bagno:     [B + "947054353.jpg?k=d2e6adf5d4cf3e6b68214c0bb4c0573d989b4964d4373ce9b8de4eb1a078b15c", "Bagno con doccia e piastrelle blu"],
     colazione: [B + "947054691.jpg?k=a493e0e6e8a8f38fa3d1cb968661effb081c577a32c48b650fae3c506e2f14df", "Sala della colazione con due tavoli e divano verde"],
     scala:     [B + "947054358.jpg?k=eb5c328f1f340730f6134cbbb9047fc97d4f95348baa0967db088020ac14ba0d", "La scala in legno che porta al soppalco"]
@@ -443,9 +443,9 @@ footer{background:#e2e7ee}
       "f3.t": "Private bathroom", "f3.d": "Shower, toiletries, hairdryer", "f4.t": "Free Wi-Fi", "f4.d": "Throughout the house, plus a TV in each room",
       "f5.t": "Adults only", "f5.d": "Guests aged 18 and over. No smoking, no pets", "f6.t": "Bicycles", "f6.d": "Rental on request",
       "rooms.h": "Three rooms, each with its own character", "rooms.ask": "Ask for availability",
-      "r1.t": "Mezzanine Room", "r1.a": "Up to 3 guests", "r1.b": "A small double bed and a single bed on the mezzanine", "r1.c": "City view",
-      "r2.t": "City Room", "r2.a": "Up to 2 guests", "r2.b": "Small double bed", "r2.c": "City view",
-      "r3.t": "Courtyard Room", "r3.a": "Up to 2 guests", "r3.b": "Small double bed", "r3.c": "Quiet, overlooking the inner courtyard",
+      "r1.t": "Costaccia Room", "r1.a": "Up to 3 guests", "r1.b": "A small double bed and a single bed on the mezzanine", "r1.c": "City view",
+      "r2.t": "Galluzza Room", "r2.a": "Up to 2 guests", "r2.b": "Small double bed", "r2.c": "City view",
+      "r3.t": "Santa Caterina Room", "r3.a": "Up to 2 guests", "r3.b": "Small double bed", "r3.c": "Quiet, overlooking the inner courtyard",
       "book.h": "Book by messaging us on WhatsApp", "book.p1": "Choose your dates and room: we prepare the message, you just send it. We reply in person with availability and price.",
       "book.p2": "No middlemen: you talk directly to the people who will open the door for you.",
       "form.in": "Arrival", "form.out": "Departure", "form.guests": "Guests", "form.room": "Room", "form.any": "No preference", "form.send": "Open WhatsApp with the message",
@@ -464,7 +464,7 @@ footer{background:#e2e7ee}
       "c7": "Classical music concerts and festivals", "c8": "Ideas for day trips: Chianti, Val d'Orcia, San Gimignano",
       "ft.floor": "first floor", "ft.times": "Times", "ft.in": "Check-in from 2:00 pm to 6:00 pm", "ft.out": "Check-out from 8:00 am to 10:30 am", "ft.lang": "We speak Italian, English and Spanish",
       "ft.contact": "Contact", "ft.legal": "National identification code (CIN):", "ft.privacy": "This website uses no cookies and collects no personal data.",
-      "e.in": "Choose your arrival date.", "e.out": "Choose your departure date.", "e.order": "Departure must be after arrival.", "e.room": "This room sleeps 2 guests at most. Choose the Mezzanine Room for 3.",
+      "e.in": "Choose your arrival date.", "e.out": "Choose your departure date.", "e.order": "Departure must be after arrival.", "e.room": "This room sleeps 2 guests at most. Choose the Costaccia Room for 3.",
       "m.hello": "Hello, I would like to book at La Magnolia B&B.", "m.in": "Arrival", "m.out": "Departure", "m.guests": "Guests", "map.short": "Map", "map.go": "Get directions", "map.h": "Find us", "map.open": "Open in Google Maps", "map.apple": "Apple Maps", "bar.book": "Book", "bar.map": "Directions",
       "m.room": "Room", "m.nights": "nights", "m.night": "night"
     },
@@ -479,9 +479,9 @@ footer{background:#e2e7ee}
       "f3.t": "Salle de bains privée", "f3.d": "Douche, produits d'accueil, sèche-cheveux", "f4.t": "Wi-Fi gratuit", "f4.d": "Dans toute la maison, et télévision en chambre",
       "f5.t": "Adultes uniquement", "f5.d": "À partir de 18 ans. Non-fumeur, animaux non admis", "f6.t": "Vélos", "f6.d": "Location sur demande",
       "rooms.h": "Trois chambres, chacune avec son caractère", "rooms.ask": "Demander les disponibilités",
-      "r1.t": "Chambre Mezzanine", "r1.a": "Jusqu'à 3 personnes", "r1.b": "Un lit double (140 cm) et un lit simple sur la mezzanine", "r1.c": "Vue sur la ville",
-      "r2.t": "Chambre Ville", "r2.a": "Jusqu'à 2 personnes", "r2.b": "Lit double (140 cm)", "r2.c": "Vue sur la ville",
-      "r3.t": "Chambre Cour", "r3.a": "Jusqu'à 2 personnes", "r3.b": "Lit double (140 cm)", "r3.c": "Au calme, côté cour intérieure",
+      "r1.t": "Chambre Costaccia", "r1.a": "Jusqu'à 3 personnes", "r1.b": "Un lit double (140 cm) et un lit simple sur la mezzanine", "r1.c": "Vue sur la ville",
+      "r2.t": "Chambre Galluzza", "r2.a": "Jusqu'à 2 personnes", "r2.b": "Lit double (140 cm)", "r2.c": "Vue sur la ville",
+      "r3.t": "Chambre Santa Caterina", "r3.a": "Jusqu'à 2 personnes", "r3.b": "Lit double (140 cm)", "r3.c": "Au calme, côté cour intérieure",
       "book.h": "Réservez en nous écrivant sur WhatsApp", "book.p1": "Choisissez vos dates et votre chambre : nous préparons le message, il ne vous reste qu'à l'envoyer. Nous répondons en personne avec les disponibilités et le prix.",
       "book.p2": "Sans intermédiaire : vous parlez directement à ceux qui vous ouvriront la porte.",
       "form.in": "Arrivée", "form.out": "Départ", "form.guests": "Personnes", "form.room": "Chambre", "form.any": "Sans préférence", "form.send": "Ouvrir WhatsApp avec le message",
@@ -500,7 +500,7 @@ footer{background:#e2e7ee}
       "c7": "Concerts et festivals de musique classique", "c8": "Idées d'excursions : Chianti, Val d'Orcia, San Gimignano",
       "ft.floor": "premier étage", "ft.times": "Horaires", "ft.in": "Arrivée de 14 h à 18 h", "ft.out": "Départ de 8 h à 10 h 30", "ft.lang": "Nous parlons italien, anglais et espagnol",
       "ft.contact": "Contact", "ft.legal": "Code d'identification national (CIN) :", "ft.privacy": "Ce site n'utilise aucun cookie et ne collecte aucune donnée personnelle.",
-      "e.in": "Choisissez la date d'arrivée.", "e.out": "Choisissez la date de départ.", "e.order": "Le départ doit être postérieur à l'arrivée.", "e.room": "Cette chambre accueille 2 personnes au maximum. Choisissez la Chambre Mezzanine pour 3.",
+      "e.in": "Choisissez la date d'arrivée.", "e.out": "Choisissez la date de départ.", "e.order": "Le départ doit être postérieur à l'arrivée.", "e.room": "Cette chambre accueille 2 personnes au maximum. Choisissez la Chambre Costaccia pour 3.",
       "m.hello": "Bonjour, je souhaite réserver à La Magnolia B&B.", "m.in": "Arrivée", "m.out": "Départ", "m.guests": "Personnes", "map.short": "Carte", "map.go": "Itinéraire", "map.h": "Nous trouver", "map.open": "Ouvrir dans Google Maps", "map.apple": "Apple Plans", "bar.book": "Réserver", "bar.map": "Itinéraire",
       "m.room": "Chambre", "m.nights": "nuits", "m.night": "nuit"
     },
@@ -515,9 +515,9 @@ footer{background:#e2e7ee}
       "f3.t": "Eigenes Bad", "f3.d": "Dusche, Pflegeprodukte, Haartrockner", "f4.t": "Kostenloses WLAN", "f4.d": "Im ganzen Haus, dazu ein Fernseher im Zimmer",
       "f5.t": "Nur für Erwachsene", "f5.d": "Ab 18 Jahren. Nichtraucher, keine Haustiere", "f6.t": "Fahrräder", "f6.d": "Verleih auf Anfrage",
       "rooms.h": "Drei Zimmer, jedes mit eigenem Charakter", "rooms.ask": "Verfügbarkeit anfragen",
-      "r1.t": "Zimmer Galerie", "r1.a": "Bis zu 3 Personen", "r1.b": "Ein französisches Doppelbett und ein Einzelbett auf der Galerie", "r1.c": "Blick auf die Stadt",
-      "r2.t": "Zimmer Stadt", "r2.a": "Bis zu 2 Personen", "r2.b": "Französisches Doppelbett", "r2.c": "Blick auf die Stadt",
-      "r3.t": "Zimmer Innenhof", "r3.a": "Bis zu 2 Personen", "r3.b": "Französisches Doppelbett", "r3.c": "Ruhig, mit Blick in den Innenhof",
+      "r1.t": "Zimmer Costaccia", "r1.a": "Bis zu 3 Personen", "r1.b": "Ein französisches Doppelbett und ein Einzelbett auf der Galerie", "r1.c": "Blick auf die Stadt",
+      "r2.t": "Zimmer Galluzza", "r2.a": "Bis zu 2 Personen", "r2.b": "Französisches Doppelbett", "r2.c": "Blick auf die Stadt",
+      "r3.t": "Zimmer Santa Caterina", "r3.a": "Bis zu 2 Personen", "r3.b": "Französisches Doppelbett", "r3.c": "Ruhig, mit Blick in den Innenhof",
       "book.h": "Buchen Sie per WhatsApp-Nachricht", "book.p1": "Wählen Sie Daten und Zimmer: Wir bereiten die Nachricht vor, Sie müssen sie nur absenden. Wir antworten persönlich mit Verfügbarkeit und Preis.",
       "book.p2": "Ohne Vermittler: Sie sprechen direkt mit den Menschen, die Ihnen die Tür öffnen.",
       "form.in": "Anreise", "form.out": "Abreise", "form.guests": "Personen", "form.room": "Zimmer", "form.any": "Kein Wunsch", "form.send": "WhatsApp mit der Nachricht öffnen",
@@ -536,13 +536,13 @@ footer{background:#e2e7ee}
       "c7": "Klassische Konzerte und Festivals", "c8": "Ideen für Ausflüge: Chianti, Val d'Orcia, San Gimignano",
       "ft.floor": "erster Stock", "ft.times": "Zeiten", "ft.in": "Anreise von 14:00 bis 18:00 Uhr", "ft.out": "Abreise von 8:00 bis 10:30 Uhr", "ft.lang": "Wir sprechen Italienisch, Englisch und Spanisch",
       "ft.contact": "Kontakt", "ft.legal": "Nationaler Identifikationscode (CIN):", "ft.privacy": "Diese Website verwendet keine Cookies und erhebt keine personenbezogenen Daten.",
-      "e.in": "Bitte wählen Sie das Anreisedatum.", "e.out": "Bitte wählen Sie das Abreisedatum.", "e.order": "Die Abreise muss nach der Anreise liegen.", "e.room": "Dieses Zimmer bietet Platz für höchstens 2 Personen. Für 3 wählen Sie das Zimmer Galerie.",
+      "e.in": "Bitte wählen Sie das Anreisedatum.", "e.out": "Bitte wählen Sie das Abreisedatum.", "e.order": "Die Abreise muss nach der Anreise liegen.", "e.room": "Dieses Zimmer bietet Platz für höchstens 2 Personen. Für 3 wählen Sie das Zimmer Costaccia.",
       "m.hello": "Guten Tag, ich möchte in La Magnolia B&B buchen.", "m.in": "Anreise", "m.out": "Abreise", "m.guests": "Personen", "map.short": "Karte", "map.go": "Route planen", "map.h": "So finden Sie uns", "map.open": "In Google Maps öffnen", "map.apple": "Apple Karten", "bar.book": "Buchen", "bar.map": "Route",
       "m.room": "Zimmer", "m.nights": "Nächte", "m.night": "Nacht"
     }
   };
   T.it = {
-    "e.in": "Scegli la data di arrivo.", "e.out": "Scegli la data di partenza.", "e.order": "La partenza deve essere dopo l'arrivo.", "e.room": "Questa camera ospita al massimo 2 persone. Per 3 scegli la Camera Soppalco.",
+    "e.in": "Scegli la data di arrivo.", "e.out": "Scegli la data di partenza.", "e.order": "La partenza deve essere dopo l'arrivo.", "e.room": "Questa camera ospita al massimo 2 persone. Per 3 scegli la Camera Costaccia.",
     "m.hello": "Buongiorno, vorrei prenotare a La Magnolia B&B.", "m.in": "Arrivo", "m.out": "Partenza", "m.guests": "Ospiti", "m.room": "Camera", "m.nights": "notti", "m.night": "notte"
   };
   var TITLE = { it: "La Magnolia B&B · Siena, via Fontebranda", en: "La Magnolia B&B · Siena, Via Fontebranda", fr: "La Magnolia B&B · Sienne, via Fontebranda", de: "La Magnolia B&B · Siena, Via Fontebranda" };
