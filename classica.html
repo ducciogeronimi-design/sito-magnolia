@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Magnolia B&amp;B · Siena, via Fontebranda</title>
+<meta name="description" content="La Magnolia B&amp;B, tre camere nel centro storico di Siena a 350 metri da Piazza del Campo. Aperto a dicembre 2026, appena ristrutturato. Prenota su WhatsApp.">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{
+  --ink:#1c2a22; --muted:#56635b; --paper:#ffffff; --leaf:#eef1ea; --sage:#7c8b5a;
+  --wall:#c8551b; --wall-deep:#a8430f; --tile:#1e3f73; --line:#d8ddd4; --wa:#128c4a;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--tile);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--tile);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,46px);letter-spacing:-.01em}
+h3{font-size:25px}
+p{margin:0 0 14px;max-width:62ch}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:20}
+.skip:focus{left:10px;top:10px}
+
+/* barra in alto */
+header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:62px}
+.brand{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
+.top nav{display:flex;gap:20px}
+.top nav a{color:var(--ink);text-decoration:none;font-size:15px}
+.top nav a:hover{text-decoration:underline}
+.langs{display:flex;gap:2px}
+.langs button{font:inherit;font-size:13px;font-weight:600;border:0;background:none;color:var(--muted);padding:8px 8px;cursor:pointer;border-radius:6px}
+.langs button[aria-pressed="true"]{background:var(--ink);color:#fff}
+@media (max-width:860px){.top nav{display:none}}
+
+/* apertura */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:center;padding-top:56px;padding-bottom:72px}
+.hero h1{font-style:italic;font-size:clamp(60px,10vw,128px);letter-spacing:-.035em;line-height:.88;position:relative;z-index:2;margin:0 -6% 26px 0}
+.hero h1 small{display:block;font-style:normal;font-size:clamp(17px,.2em,30px);line-height:1.3;letter-spacing:0;margin-top:.9em;color:var(--muted)}
+.new{display:inline-block;background:var(--wall);color:#fff;font-weight:600;font-size:18px;line-height:1.3;padding:12px 18px;border-radius:4px;margin:0 0 22px}
+.hero .lede{font-size:19px;color:var(--muted);max-width:40ch}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:15px 22px;border-radius:999px;border:0;cursor:pointer;font-family:inherit}
+.cta:hover{background:#0e7a40}
+.cta svg{width:22px;height:22px;fill:currentColor;flex:none}
+.shot{position:relative}
+.shot::before{content:"";position:absolute;inset:36px -60px -36px 60px;background:var(--wall);border-radius:6px}
+.ph{position:relative;background:var(--leaf);border-radius:6px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.missing{display:flex;align-items:flex-end;background:linear-gradient(150deg,var(--sage),#55633c)}
+.ph.missing img{display:none}
+.ph.missing::after{content:attr(data-alt);color:#fff;font-size:14px;padding:16px;max-width:30ch}
+.hero .ph{aspect-ratio:4/5}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:30px;padding-bottom:48px;gap:34px}
+  .hero h1{margin-right:0}
+  .shot::before{inset:22px -22px -22px 40px}
+  .hero .ph{aspect-ratio:4/3}
+}
+
+section{padding:84px 0}
+section.tint{background:var(--leaf)}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.intro .big{font-family:var(--serif);font-size:clamp(22px,2.6vw,29px);line-height:1.35;max-width:26ch;margin:0}
+.facts{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.facts li{padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+.facts b{display:block;font-weight:600}
+.facts span{color:var(--muted)}
+@media (max-width:860px){section{padding:58px 0}.intro{grid-template-columns:1fr;gap:26px}.facts{grid-template-columns:1fr}}
+
+/* camere */
+.room{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:44px;align-items:center;margin-top:56px}
+.room:nth-of-type(even) .ph{order:2}
+.room .ph{aspect-ratio:3/2}
+.room ul{margin:14px 0 20px;padding:0;list-style:none}
+.room li{padding:7px 0 7px 24px;position:relative;color:var(--muted);font-size:16px}
+.room li::before{content:"";position:absolute;left:2px;top:17px;width:10px;height:2px;background:var(--wall)}
+.link-wa{font-weight:600;color:var(--wa)}
+.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:64px}
+.pair .ph{aspect-ratio:4/3}
+@media (max-width:860px){.room{grid-template-columns:1fr;gap:20px;margin-top:40px}.room:nth-of-type(even) .ph{order:0}.pair{grid-template-columns:1fr}}
+
+/* prenotazione */
+.book{background:var(--ink);color:#fff}
+.book h2{color:#fff}
+.book p{color:#c9d2cc}
+.book .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;background:#fff;color:var(--ink);padding:26px;border-radius:8px}
+form label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+form input,form select{width:100%;font:inherit;padding:12px;border:1px solid #b9c2bb;border-radius:6px;background:#fff;color:var(--ink);min-height:48px}
+form .full{grid-column:1/-1}
+.err{color:#a4260f;font-size:14px;margin-top:6px;min-height:20px}
+form .cta{width:100%;justify-content:center}
+.fine{font-size:14px;color:var(--muted);margin:0}
+@media (max-width:860px){.book .grid{grid-template-columns:1fr;gap:24px}form{grid-template-columns:1fr;padding:20px}}
+
+/* come arrivare e città */
+.routes{margin-top:40px;border-top:1px solid var(--ink)}
+.route{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;padding:28px 0;border-bottom:1px solid var(--line)}
+.route h3 span{display:block}
+.route h3 span+span{font-family:var(--sans);font-size:15px;color:var(--muted);margin-top:8px}
+.route p{margin-bottom:10px}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0;padding:0;list-style:none;font-size:16px}
+.links a{font-weight:600}
+@media (max-width:860px){.route{grid-template-columns:1fr;gap:10px;padding:22px 0}}
+.city{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;margin-top:36px}
+.city a{display:block;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.city a b{display:block;font-family:var(--serif);font-weight:400;font-size:23px;color:var(--tile);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.city a span{color:var(--muted);font-size:16px}
+@media (max-width:860px){.city{grid-template-columns:1fr}}
+
+footer{background:var(--leaf);padding:52px 0 36px;font-size:15px;color:var(--muted)}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+footer b{color:var(--ink);display:block;margin-bottom:6px}
+footer p{margin:0 0 6px}
+.legal{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+@media (max-width:860px){footer .cols{grid-template-columns:1fr}}
+
+/* ===== profondità e accesso alla mappa (comune ai tre stili) ===== */
+.ph{box-shadow:0 22px 44px -22px rgba(20,32,26,.5)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn2{display:inline-flex;align-items:center;gap:9px;border:1.5px solid currentColor;color:var(--ink);text-decoration:none;font-weight:600;font-size:17px;padding:13px 20px;border-radius:999px;background:transparent}
+.btn2 svg,.maplink svg{width:20px;height:20px;fill:currentColor;flex:none}
+.btn2:hover{background:rgba(0,0,0,.06)}
+.maplink{display:inline-flex;align-items:center;gap:6px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:600;padding:8px 10px;border-radius:999px;border:1px solid var(--line)}
+.mapcard{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;margin-top:30px;padding:26px 28px;background:var(--ink);color:#fff;border-radius:8px;box-shadow:0 22px 44px -24px rgba(20,32,26,.6)}
+.mapcard b{font-family:var(--serif);font-weight:400;font-size:28px;display:block;line-height:1.15}
+.mapcard>div:first-child span{color:#cfd6d1}
+.mapcard .actions{margin:0}
+.mapcard .btn2{color:#fff}
+.mapcard .btn2.solid{background:#fff;color:var(--ink);border-color:#fff}
+@media (max-width:860px){.mapcard{grid-template-columns:1fr;padding:22px}}
+.bar{display:none}
+@media (max-width:860px){
+  body{padding-bottom:74px}
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:15;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+  .bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+  .bar a svg{width:20px;height:20px;fill:currentColor}
+  .bar .w{background:var(--wa);color:#fff}
+  .bar .m{background:var(--ink);color:#fff}
+  .top .maplink span{display:none}
+}
+.art{display:none;pointer-events:none}
+.styles{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 22px;background:#1b1b1b;color:#e9e9e9;font-size:14px}
+.styles a{font-weight:600;border:1px solid #666;color:#e9e9e9;padding:6px 12px;border-radius:999px;text-decoration:none}
+.styles button{font:inherit;font-weight:600;border:1px solid #666;background:none;color:#e9e9e9;padding:6px 12px;border-radius:999px;cursor:pointer}
+.styles button[aria-pressed="true"]{background:#fff;color:#111;border-color:#fff}
+
+/* ===== STILE A · Disegno: la tavola dell'architetto ===== */
+[data-style="a"]{--serif:"Avenir Next","Century Gothic",Futura,"Gill Sans","Trebuchet MS",sans-serif;--ink:#14233b;--muted:#4f5d73;--leaf:#f2f5f9;--line:#c9d3e0;--tile:#1a4a8c}
+[data-style="a"] .hero,[data-style="a"] section.tint{background-image:linear-gradient(#e3e9f1 1px,transparent 1px),linear-gradient(90deg,#e3e9f1 1px,transparent 1px);background-size:28px 28px}
+[data-style="a"] .hero .wrap{padding-bottom:36px}
+[data-style="a"] .hero h1{font-size:clamp(56px,9vw,116px);font-style:normal;font-weight:200;letter-spacing:-.045em;line-height:.92}
+[data-style="a"] .hero h1 small{font-weight:400;letter-spacing:0}
+[data-style="a"] h2{font-weight:300;letter-spacing:-.02em}
+[data-style="a"] h3{font-weight:400}
+[data-style="a"] .brand{font-style:normal;font-weight:300;letter-spacing:.01em}
+[data-style="a"] .new{background:#fff;color:var(--wall-deep);border:2px solid var(--wall);border-radius:0;transform:rotate(-1.5deg);box-shadow:5px 5px 0 var(--wall)}
+[data-style="a"] .shot::before{background:none;border:1.5px solid var(--wall);border-radius:0;inset:24px -24px -24px 24px}
+[data-style="a"] .ph{border-radius:0;outline:1.5px solid var(--ink);outline-offset:9px;box-shadow:14px 14px 0 rgba(20,35,59,.12)}
+[data-style="a"] .room .ph,[data-style="a"] .pair .ph{margin:9px}
+[data-style="a"] .art-a{display:block;width:100%;height:auto;max-width:1120px;margin:0 auto;padding:0 22px}
+[data-style="a"] .art-a *{vector-effect:non-scaling-stroke}
+[data-style="a"] .book{background-color:#12305c;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:28px 28px}
+[data-style="a"] form{border-radius:0;box-shadow:12px 12px 0 rgba(0,0,0,.25)}
+[data-style="a"] .mapcard{border-radius:0;background:#12305c}
+[data-style="a"] .routes{border-top:1.5px solid var(--ink)}
+[data-style="a"] .cta,[data-style="a"] .btn2{border-radius:0}
+
+/* ===== STILE B · Marmo: le fasce bianche e nere del Duomo ===== */
+[data-style="b"]{--serif:Didot,"Bodoni 72","Bodoni MT","Playfair Display","Times New Roman",serif;--ink:#14201a;--leaf:#f4f2ee;--paper:#fbfaf8;--line:#d9d6cf}
+[data-style="b"] body,body[data-style="b"]{background:#fbfaf8}
+[data-style="b"] header.top{background:#14201a;border-bottom:0}
+[data-style="b"] .top .brand,[data-style="b"] .top nav a,[data-style="b"] .maplink{color:#fff}
+[data-style="b"] .maplink{border-color:#4d5a52}
+[data-style="b"] .langs button{color:#b8c2bb}
+[data-style="b"] .langs button[aria-pressed="true"]{background:#fff;color:#14201a}
+[data-style="b"] .brand{font-style:normal;font-weight:700;letter-spacing:.01em}
+[data-style="b"] .hero h1{font-size:clamp(56px,9vw,118px);font-style:normal;font-weight:700;letter-spacing:-.035em;line-height:.88}
+[data-style="b"] .hero h1 small{font-family:var(--sans);font-weight:400}
+[data-style="b"] h2{font-weight:700;letter-spacing:-.02em}
+[data-style="b"] .shot::before{background:repeating-linear-gradient(0deg,#14201a 0 22px,#fbfaf8 22px 44px);border-radius:0;inset:-34px -60px -34px 46%;box-shadow:0 0 0 1px #14201a}
+[data-style="b"] .ph{border-radius:0;box-shadow:0 34px 70px -24px rgba(0,0,0,.6)}
+[data-style="b"] .new{border-radius:0;font-family:var(--serif);font-size:21px;font-weight:700;background:#14201a;border-left:10px solid var(--wall)}
+[data-style="b"] section.tint::before,[data-style="b"] .book::before{content:"";display:block;height:66px;margin:-84px 0 70px;background:repeating-linear-gradient(0deg,#14201a 0 11px,#fbfaf8 11px 22px)}
+[data-style="b"] .room .ph{outline:10px solid #fff;box-shadow:0 30px 60px -22px rgba(0,0,0,.55)}
+[data-style="b"] form{border-radius:0;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+[data-style="b"] .mapcard{border-radius:0;border-left:22px solid transparent;border-image:repeating-linear-gradient(0deg,#fbfaf8 0 11px,#14201a 11px 22px) 0 0 0 22}
+[data-style="b"] .cta,[data-style="b"] .btn2{border-radius:2px}
+[data-style="b"] .city a b{color:#14201a}
+@media (max-width:860px){[data-style="b"] section.tint::before,[data-style="b"] .book::before{margin:-58px 0 46px;height:44px}[data-style="b"] .shot::before{inset:-18px -22px -18px 40%}}
+
+/* ===== STILE C · Terra di Siena: mattone, archi e la conchiglia del Campo ===== */
+[data-style="c"]{--ink:#2b1a12;--muted:#6d5648;--leaf:#f4e8dd;--line:#e2d0c0;--tile:#7a3115;--terra:#8f3d1f;--terra-deep:#5c2410}
+[data-style="c"] .hero{background:var(--terra);color:#fff}
+[data-style="c"] .hero h1{color:#fff;text-shadow:0 6px 30px rgba(60,20,5,.35)}
+[data-style="c"] .hero h1 small,[data-style="c"] .hero .lede{color:#f6dccb}
+[data-style="c"] .hero .btn2{color:#fff}
+[data-style="c"] .new{background:#fff;color:var(--terra-deep);border-radius:999px;padding:12px 22px}
+[data-style="c"] .shot::before{background:var(--terra-deep);border-radius:50% 50% 8px 8px / 32% 32% 8px 8px;inset:26px -30px -26px 30px}
+[data-style="c"] .hero .ph{border-radius:50% 50% 8px 8px / 32% 32% 8px 8px;box-shadow:0 30px 60px -20px rgba(30,8,0,.7)}
+[data-style="c"] .room .ph{border-radius:46% 46% 8px 8px / 44% 44% 8px 8px;box-shadow:18px 18px 0 var(--terra)}
+[data-style="c"] .pair .ph{border-radius:50% 50% 8px 8px / 40% 40% 8px 8px;box-shadow:10px 10px 0 #d9b9a3}
+[data-style="c"] .art-c{display:block;position:absolute;right:-6%;bottom:0;width:min(900px,90%);height:auto;z-index:0}
+[data-style="c"] .hero .wrap{position:relative;z-index:1}
+[data-style="c"] .book{background:var(--terra-deep)}
+[data-style="c"] .book p{color:#ecd3c4}
+[data-style="c"] .mapcard{background:var(--terra);border-radius:28px}
+[data-style="c"] .mapcard>div:first-child span{color:#f6dccb}
+[data-style="c"] .mapcard .btn2.solid{color:var(--terra-deep)}
+[data-style="c"] form{border-radius:22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+[data-style="c"] h2{font-style:italic}
+[data-style="c"] .routes{border-top:2px solid var(--terra)}
+[data-style="c"] .room li::before{background:var(--terra)}
+[data-style="c"] footer{background:var(--leaf)}
+</style>
+</head>
+<body data-style="a">
+<a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
+
+<div class="styles" role="group" aria-label="Anteprima dello stile"><a href="index.html">‹ Tutte le varianti</a>Stile: <button type="button" data-style-btn="a" aria-pressed="true">1 Disegno</button><button type="button" data-style-btn="b" aria-pressed="false">2 Marmo</button><button type="button" data-style-btn="c" aria-pressed="false">3 Terra di Siena</button><a href="galleria.html">Successiva ›</a></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">La Magnolia</a>
+    <nav aria-label="Sezioni">
+      <a href="#camere" data-i18n="nav.rooms">Camere</a>
+      <a href="#prenota" data-i18n="nav.book">Prenota</a>
+      <a href="#arrivare" data-i18n="nav.arrive">Come arrivare</a>
+      <a href="#siena" data-i18n="nav.city">Siena</a>
+    </nav>
+    <a class="maplink" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Fontebranda+56%2C+53100+Siena+SI%2C+Italia" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span data-i18n="map.short">Mappa</span></a>
+    <div class="langs" role="group" aria-label="Lingua / Language">
+      <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="Italiano">IT</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false" lang="fr" aria-label="Français">FR</button>
+      <button type="button" data-lang="de" aria-pressed="false" lang="de" aria-label="Deutsch">DE</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>La Magnolia <small data-i18n="hero.sub">Bed &amp; breakfast a Siena, in via Fontebranda</small></h1>
+      <p class="new" data-i18n="hero.new">Aperto a dicembre 2026, appena ristrutturato</p>
+      <p class="lede" data-i18n="hero.lede">Tre camere nuove nel centro storico, a 350 metri da Piazza del Campo. Colazione inclusa.</p>
+      <div class="actions"><a class="cta" href="#prenota"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/></svg><span data-i18n="cta.book">Prenota su WhatsApp</span></a><a class="btn2" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Fontebranda+56%2C+53100+Siena+SI%2C+Italia" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span data-i18n="map.go">Indicazioni stradali</span></a></div>
+    </div>
+    <div class="shot"><div class="ph" data-photo="hero"></div></div>
+  </div>
+  <svg class="art art-c" viewBox="0 0 900 460" aria-hidden="true"><g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"><line x1="450" y1="460" x2="863" y2="310"/><line x1="450" y1="460" x2="799" y2="192"/><line x1="450" y1="460" x2="702" y2="100"/><line x1="450" y1="460" x2="582" y2="40"/><line x1="450" y1="460" x2="450" y2="20"/><line x1="450" y1="460" x2="318" y2="40"/><line x1="450" y1="460" x2="198" y2="100"/><line x1="450" y1="460" x2="101" y2="192"/><line x1="450" y1="460" x2="37" y2="310"/><path d="M863 310 A440 440 0 0 0 37 310"/><path d="M732 357 A300 300 0 0 0 168 357"/><path d="M591 409 A150 150 0 0 0 309 409"/></g></svg>
+  <svg class="art art-a" viewBox="0 0 1200 170" aria-hidden="true"><g fill="none" stroke="#14233b" stroke-width="1.5"><path d="M0 150 H1200"/><path d="M662 150 V88 Q662 44 732 24 Q802 44 802 88 V150 M824 150 V88 Q824 44 894 24 Q964 44 964 88 V150 M986 150 V88 Q986 44 1056 24 Q1126 44 1126 88 V150"/><path d="M640 150 V8 H1150 V150"/><path d="M650 8 v-8 h18 v8 M688 8 v-8 h18 v8 M726 8 v-8 h18 v8 M764 8 v-8 h18 v8 M802 8 v-8 h18 v8 M840 8 v-8 h18 v8 M878 8 v-8 h18 v8 M916 8 v-8 h18 v8 M954 8 v-8 h18 v8 M992 8 v-8 h18 v8 M1030 8 v-8 h18 v8 M1068 8 v-8 h18 v8 M1106 8 v-8 h18 v8 "/><path d="M40 118 H560 M40 110 v16 M560 110 v16" stroke="#c8551b"/><path d="M640 160 H1150 M640 154 v12 M1150 154 v12" stroke="#c8551b"/></g><g font-family="system-ui,sans-serif" font-size="15" fill="#a8430f"><text x="300" y="106" text-anchor="middle">Piazza del Campo 350 m</text><text x="895" y="169" text-anchor="middle" font-size="13">Fontebranda 100 m</text></g></svg>
+</div>
+
+<section>
+  <div class="wrap intro">
+    <p class="big" data-i18n="intro.big">Al primo piano di un palazzo di via Fontebranda, tra la casa di Santa Caterina e il Duomo. Si esce dal portone e Siena si gira a piedi.</p>
+    <div>
+      <p data-i18n="intro.p">Abbiamo ristrutturato tutto nel 2026: impianti, bagni, arredi. Ogni camera ha il suo bagno privato, l'aria condizionata e un colore diverso, preso dai muri e dalle maioliche della città.</p>
+      <ul class="facts">
+        <li><b data-i18n="f1.t">Colazione inclusa</b><span data-i18n="f1.d">A buffet, con scelta senza glutine</span></li>
+        <li><b data-i18n="f2.t">Aria condizionata</b><span data-i18n="f2.d">In ogni camera, caldo e freddo</span></li>
+        <li><b data-i18n="f3.t">Bagno privato</b><span data-i18n="f3.d">Doccia, set di cortesia, asciugacapelli</span></li>
+        <li><b data-i18n="f4.t">Wi-Fi gratuito</b><span data-i18n="f4.d">In tutta la casa, e TV in camera</span></li>
+        <li><b data-i18n="f5.t">Solo adulti</b><span data-i18n="f5.d">Dai 18 anni. Non si fuma, niente animali</span></li>
+        <li><b data-i18n="f6.t">Biciclette</b><span data-i18n="f6.d">Noleggio su richiesta</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="camere">
+  <div class="wrap">
+    <h2 data-i18n="rooms.h">Tre camere, ognuna con il suo carattere</h2>
+
+    <div class="room">
+      <div class="ph" data-photo="soppalco"></div>
+      <div>
+        <h3 data-i18n="r1.t">Camera Soppalco</h3>
+        <ul>
+          <li data-i18n="r1.a">Fino a 3 persone</li>
+          <li data-i18n="r1.b">Un letto matrimoniale alla francese e un letto singolo sul soppalco</li>
+          <li data-i18n="r1.c">Vista sulla città</li>
+        </ul>
+        <a class="link-wa" href="#prenota" data-room="soppalco" data-i18n="rooms.ask">Chiedi disponibilità</a>
+      </div>
+    </div>
+
+    <div class="room">
+      <div class="ph" data-photo="citta"></div>
+      <div>
+        <h3 data-i18n="r2.t">Camera Città</h3>
+        <ul>
+          <li data-i18n="r2.a">Fino a 2 persone</li>
+          <li data-i18n="r2.b">Letto matrimoniale alla francese</li>
+          <li data-i18n="r2.c">Vista sulla città</li>
+        </ul>
+        <a class="link-wa" href="#prenota" data-room="citta" data-i18n="rooms.ask">Chiedi disponibilità</a>
+      </div>
+    </div>
+
+    <div class="room">
+      <div class="ph" data-photo="cortile"></div>
+      <div>
+        <h3 data-i18n="r3.t">Camera Cortile</h3>
+        <ul>
+          <li data-i18n="r3.a">Fino a 2 persone</li>
+          <li data-i18n="r3.b">Letto matrimoniale alla francese</li>
+          <li data-i18n="r3.c">Affaccio silenzioso sul cortile interno</li>
+        </ul>
+        <a class="link-wa" href="#prenota" data-room="cortile" data-i18n="rooms.ask">Chiedi disponibilità</a>
+      </div>
+    </div>
+
+    <div class="pair">
+      <div class="ph" data-photo="bagno"></div>
+      <div class="ph" data-photo="colazione"></div>
+      <div class="ph" data-photo="scala"></div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="prenota">
+  <div class="wrap grid">
+    <div>
+      <h2 data-i18n="book.h">Prenota scrivendoci su WhatsApp</h2>
+      <p style="margin-top:18px" data-i18n="book.p1">Scegli date e camera: prepariamo noi il messaggio, tu devi solo inviarlo. Rispondiamo di persona con disponibilità e prezzo.</p>
+      <p data-i18n="book.p2">Nessun intermediario: parli direttamente con chi ti aprirà la porta.</p>
+    </div>
+    <form id="form" novalidate>
+      <div><label for="in" data-i18n="form.in">Arrivo</label><input id="in" type="date" required><div class="err" id="e-in" role="alert"></div></div>
+      <div><label for="out" data-i18n="form.out">Partenza</label><input id="out" type="date" required><div class="err" id="e-out" role="alert"></div></div>
+      <div><label for="guests" data-i18n="form.guests">Ospiti</label><select id="guests"><option>1</option><option selected>2</option><option>3</option></select></div>
+      <div><label for="room" data-i18n="form.room">Camera</label><select id="room">
+        <option value="any" data-i18n="form.any">Nessuna preferenza</option>
+        <option value="soppalco" data-i18n="r1.t">Camera Soppalco</option>
+        <option value="citta" data-i18n="r2.t">Camera Città</option>
+        <option value="cortile" data-i18n="r3.t">Camera Cortile</option></select><div class="err" id="e-room" role="alert"></div></div>
+      <div class="full"><button class="cta" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/></svg><span data-i18n="form.send">Apri WhatsApp con il messaggio</span></button></div>
+      <p class="fine full" data-i18n="form.fine">Arrivo dalle 14 alle 18, partenza entro le 10:30. Il modulo non salva nulla: compone solo il testo del messaggio.</p>
+    </form>
+  </div>
+</section>
+
+<section id="arrivare">
+  <div class="wrap">
+    <h2 data-i18n="arr.h">Come arrivare</h2>
+    <p style="margin-top:16px;color:var(--muted)" data-i18n="arr.p">Orari e tariffe cambiano: per questo ti mandiamo ai siti ufficiali, sempre aggiornati.</p>
+    <div class="mapcard">
+      <div><b data-i18n="map.h">Siamo qui</b><span>Via Fontebranda 56, <span data-i18n="ft.floor">primo piano</span>, 53100 Siena</span></div>
+      <div class="actions"><a class="btn2 solid" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Fontebranda+56%2C+53100+Siena+SI%2C+Italia" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span data-i18n="map.go">Indicazioni stradali</span></a><a class="btn2" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Fontebranda+56%2C+53100+Siena+SI%2C+Italia" rel="noopener" target="_blank" data-i18n="map.open">Apri in Google Maps</a><a class="btn2" href="https://maps.apple.com/?daddr=Via+Fontebranda+56%2C+53100+Siena%2C+Italia" rel="noopener" target="_blank" data-i18n="map.apple">Apple Mappe</a></div>
+    </div>
+    <div class="routes">
+      <div class="route">
+        <h3><span data-i18n="a1.t">Dall'aeroporto di Firenze</span><span data-i18n="a1.s">Circa 75 km</span></h3>
+        <div>
+          <p data-i18n="a1.p">Dall'aeroporto il tram T2 porta in centro a Firenze. Dall'autostazione accanto alla stazione di Santa Maria Novella parte il bus rapido 131R per Siena, circa un'ora e un quarto, con arrivo in centro. In alternativa c'è il treno.</p>
+          <ul class="links">
+            <li><a href="https://www.aeroporto.firenze.it/" rel="noopener" data-i18n="l.flr">Aeroporto di Firenze</a></li>
+            <li><a href="https://www.at-bus.it/" rel="noopener" data-i18n="l.at">Autolinee Toscane, bus 131R</a></li>
+            <li><a href="https://www.trenitalia.com/" rel="noopener">Trenitalia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="route">
+        <h3><span data-i18n="a2.t">Dall'aeroporto di Pisa</span><span data-i18n="a2.s">Circa 150 km</span></h3>
+        <div>
+          <p data-i18n="a2.p">Dall'aeroporto si raggiunge la stazione di Pisa Centrale, poi treno per Siena con cambio a Empoli. In alcuni periodi ci sono anche autobus diretti.</p>
+          <ul class="links">
+            <li><a href="https://www.pisa-airport.com/" rel="noopener" data-i18n="l.psa">Aeroporto di Pisa</a></li>
+            <li><a href="https://www.trenitalia.com/" rel="noopener">Trenitalia</a></li>
+            <li><a href="https://www.flixbus.it/" rel="noopener">FlixBus</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="route">
+        <h3><span data-i18n="a3.t">Dalla stazione dei treni di Siena</span><span data-i18n="a3.s">Circa 3,5 km</span></h3>
+        <div>
+          <p data-i18n="a3.p">La stazione è fuori dalle mura. Gli autobus urbani salgono in centro in pochi minuti, con fermate in piazza del Sale, via Tozzi e piazza Gramsci; da lì si prosegue a piedi. Con i bagagli il taxi è la scelta più comoda.</p>
+          <ul class="links">
+            <li><a href="https://www.at-bus.it/" rel="noopener" data-i18n="l.urb">Autobus urbani di Siena</a></li>
+            <li><a href="https://www.trenitalia.com/" rel="noopener">Trenitalia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="route">
+        <h3><span data-i18n="a4.t">Dalla stazione dei pullman di Siena</span><span data-i18n="a4.s">Piazza Gramsci e via Tozzi</span></h3>
+        <div>
+          <p data-i18n="a4.p">I pullman da Firenze e quelli a lunga percorrenza arrivano in piazza Gramsci, già dentro il centro storico. Da lì La Magnolia si raggiunge a piedi in una decina di minuti, in discesa.</p>
+          <ul class="links">
+            <li><a href="https://www.at-bus.it/" rel="noopener">Autolinee Toscane</a></li>
+            <li><a href="https://www.flixbus.it/" rel="noopener">FlixBus</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="route">
+        <h3><span data-i18n="a5.t">In auto</span><span data-i18n="a5.s">Centro a traffico limitato</span></h3>
+        <div>
+          <p data-i18n="a5.p">Il centro storico è zona a traffico limitato: non si entra con l'auto. Il parcheggio più vicino è il Santa Caterina, collegato al centro da scale mobili. Scrivici prima di partire: ti diciamo dove lasciare l'auto e i bagagli.</p>
+          <ul class="links">
+            <li><a href="https://www.sienaparcheggi.com/" rel="noopener" data-i18n="l.park">Siena Parcheggi</a></li>
+            <li><a href="https://www.openstreetmap.org/?mlat=43.3189&amp;mlon=11.3282#map=18/43.3189/11.3282" rel="noopener" data-i18n="l.map">Via Fontebranda 56 sulla mappa</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="siena">
+  <div class="wrap">
+    <h2 data-i18n="city.h">Cosa succede a Siena</h2>
+    <p style="margin-top:16px;color:var(--muted)" data-i18n="city.p">Mostre, concerti, Palio e Strade Bianche: ecco dove trovare i programmi aggiornati, direttamente da chi li organizza.</p>
+    <div class="city">
+      <a href="https://www.visitsiena.it/" rel="noopener"><b>Visit Siena</b><span data-i18n="c1">Il portale turistico ufficiale della città: eventi, musei, visite guidate</span></a>
+      <a href="https://www.comune.siena.it/" rel="noopener"><b data-i18n="c2.t">Comune di Siena</b><span data-i18n="c2">Avvisi, iniziative e il calendario del Palio</span></a>
+      <a href="https://www.visittuscany.com/it/top-event/palio-di-siena/" rel="noopener" data-href-en="https://www.visittuscany.com/en/topevents/the-palio-of-siena/"><b data-i18n="c3.t">Il Palio</b><span data-i18n="c3">Il 2 luglio e il 16 agosto in Piazza del Campo, con quattro giorni di prove</span></a>
+      <a href="https://www.strade-bianche.it/" rel="noopener"><b>Strade Bianche</b><span data-i18n="c4">La corsa ciclistica sulle strade sterrate, a inizio marzo, con arrivo in Piazza del Campo</span></a>
+      <a href="https://operaduomo.siena.it/" rel="noopener"><b data-i18n="c5.t">Duomo di Siena</b><span data-i18n="c5">Orari, biglietti e i periodi in cui il pavimento è scoperto</span></a>
+      <a href="https://www.santamariadellascala.com/" rel="noopener"><b>Santa Maria della Scala</b><span data-i18n="c6">Il grande complesso museale davanti al Duomo, con mostre tutto l'anno</span></a>
+      <a href="https://www.chigiana.org/" rel="noopener"><b>Accademia Chigiana</b><span data-i18n="c7">Concerti e festival di musica classica</span></a>
+      <a href="https://www.visittuscany.com/it/localita/siena" rel="noopener"><b>Visit Tuscany</b><span data-i18n="c8">Idee per gite nei dintorni: Chianti, Val d'Orcia, San Gimignano</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="bar"><a class="w" href="#prenota"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z"/></svg><span data-i18n="bar.book">Prenota</span></a><a class="m" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Fontebranda+56%2C+53100+Siena+SI%2C+Italia" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span data-i18n="bar.map">Indicazioni</span></a></div>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><b>La Magnolia B&amp;B</b><p>Via Fontebranda 56, <span data-i18n="ft.floor">primo piano</span></p><p>53100 Siena, Italia</p></div>
+      <div><b data-i18n="ft.times">Orari</b><p data-i18n="ft.in">Arrivo dalle 14:00 alle 18:00</p><p data-i18n="ft.out">Partenza dalle 8:00 alle 10:30</p><p data-i18n="ft.lang">Parliamo italiano, inglese e spagnolo</p></div>
+      <div><b data-i18n="ft.contact">Contatti</b><p><a href="#prenota" data-i18n="cta.book">Prenota su WhatsApp</a></p><p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Fontebranda+56%2C+53100+Siena+SI%2C+Italia" rel="noopener" target="_blank" data-i18n="map.go">Indicazioni stradali</a></p></div>
+    </div>
+    <p class="legal"><span data-i18n="ft.legal">Codice identificativo nazionale (CIN):</span> <span id="cin">da inserire</span>. <span data-i18n="ft.privacy">Questo sito non usa cookie e non raccoglie dati personali.</span></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  /* ====== DA COMPILARE PRIMA DI PUBBLICARE ====== */
+  var CONFIG = {
+    whatsapp: "",          // numero con prefisso internazionale, solo cifre: es. "393331234567"
+    cin: ""                // codice identificativo nazionale della struttura
+  };
+
+  /* Foto: per ora caricate dalla scheda Booking. Da sostituire con i file originali (cartella img/). */
+  var B = "https://cf.bstatic.com/xdata/images/hotel/max1024x768/";
+  var PHOTOS = {
+    hero:      [B + "947053999.jpg?k=a37813dfa0efea68f09db4a5e05df027679ebb839f9794b9dcd535adc2e409b6", "Camera con letto verde, pareti arancioni e la scala del soppalco"],
+    soppalco:  [B + "947053985.jpg?k=0db7cb07c27299e6884b94941a5b79bb9b50fb65e885846cfc31107ec4675e65", "Camera Soppalco: letto matrimoniale e pareti arancioni"],
+    citta:     [B + "947054349.jpg?k=9aeac4c0880ce826684054d102489bbce86073b8067e16f424ff933d3cb036b8", "Camera Città: letto con coperta blu e maioliche alle pareti"],
+    cortile:   [B + "947054541.jpg?k=bfda2403f49867fc46ef3becc4a23487dfd7ad22bc2644abf9f3093e73577115", "Camera Cortile"],
+    bagno:     [B + "947054353.jpg?k=d2e6adf5d4cf3e6b68214c0bb4c0573d989b4964d4373ce9b8de4eb1a078b15c", "Bagno con doccia e piastrelle blu"],
+    colazione: [B + "947054691.jpg?k=a493e0e6e8a8f38fa3d1cb968661effb081c577a32c48b650fae3c506e2f14df", "Sala della colazione con due tavoli e divano verde"],
+    scala:     [B + "947054358.jpg?k=eb5c328f1f340730f6134cbbb9047fc97d4f95348baa0967db088020ac14ba0d", "La scala in legno che porta al soppalco"]
+  };
+
+  var T = {
+    en: {
+      "skip": "Skip to content", "nav.rooms": "Rooms", "nav.book": "Book", "nav.arrive": "Getting here", "nav.city": "Siena",
+      "hero.sub": "Bed & breakfast in Siena, on Via Fontebranda", "hero.new": "Opened in December 2026, newly renovated",
+      "hero.lede": "Three brand-new rooms in the historic centre, 350 metres from Piazza del Campo. Breakfast included.",
+      "cta.book": "Book on WhatsApp",
+      "intro.big": "On the first floor of a townhouse on Via Fontebranda, between the house of Saint Catherine and the Cathedral. Step out of the door and Siena is yours on foot.",
+      "intro.p": "We renovated everything in 2026: wiring, bathrooms, furniture. Each room has its own private bathroom, air conditioning and a colour of its own, taken from the city's walls and majolica tiles.",
+      "f1.t": "Breakfast included", "f1.d": "Buffet, with gluten-free options", "f2.t": "Air conditioning", "f2.d": "In every room, heating and cooling",
+      "f3.t": "Private bathroom", "f3.d": "Shower, toiletries, hairdryer", "f4.t": "Free Wi-Fi", "f4.d": "Throughout the house, plus a TV in each room",
+      "f5.t": "Adults only", "f5.d": "Guests aged 18 and over. No smoking, no pets", "f6.t": "Bicycles", "f6.d": "Rental on request",
+      "rooms.h": "Three rooms, each with its own character", "rooms.ask": "Ask for availability",
+      "r1.t": "Mezzanine Room", "r1.a": "Up to 3 guests", "r1.b": "A small double bed and a single bed on the mezzanine", "r1.c": "City view",
+      "r2.t": "City Room", "r2.a": "Up to 2 guests", "r2.b": "Small double bed", "r2.c": "City view",
+      "r3.t": "Courtyard Room", "r3.a": "Up to 2 guests", "r3.b": "Small double bed", "r3.c": "Quiet, overlooking the inner courtyard",
+      "book.h": "Book by messaging us on WhatsApp", "book.p1": "Choose your dates and room: we prepare the message, you just send it. We reply in person with availability and price.",
+      "book.p2": "No middlemen: you talk directly to the people who will open the door for you.",
+      "form.in": "Arrival", "form.out": "Departure", "form.guests": "Guests", "form.room": "Room", "form.any": "No preference", "form.send": "Open WhatsApp with the message",
+      "form.fine": "Check-in from 2 pm to 6 pm, check-out by 10:30 am. The form stores nothing: it only writes the message text.",
+      "arr.h": "Getting here", "arr.p": "Timetables and fares change, so we point you to the official websites, which are always up to date.",
+      "a1.t": "From Florence airport", "a1.s": "About 75 km", "a1.p": "From the airport, tram T2 takes you to central Florence. From the bus station next to Santa Maria Novella railway station, the 131R express bus runs to Siena in about an hour and a quarter and arrives in the centre. The train is an alternative.",
+      "a2.t": "From Pisa airport", "a2.s": "About 150 km", "a2.p": "From the airport, reach Pisa Centrale station, then take the train to Siena, changing at Empoli. In some periods there are direct coaches too.",
+      "a3.t": "From Siena railway station", "a3.s": "About 3.5 km", "a3.p": "The station lies outside the city walls. City buses climb to the centre in a few minutes, stopping at Piazza del Sale, Via Tozzi and Piazza Gramsci; from there you continue on foot. With luggage, a taxi is the easiest choice.",
+      "a4.t": "From Siena bus station", "a4.s": "Piazza Gramsci and Via Tozzi", "a4.p": "Coaches from Florence and long-distance coaches arrive at Piazza Gramsci, already inside the historic centre. From there La Magnolia is about ten minutes on foot, downhill.",
+      "a5.t": "By car", "a5.s": "Limited traffic zone", "a5.p": "The historic centre is a limited traffic zone: you cannot drive in. The nearest car park is Santa Caterina, linked to the centre by escalators. Message us before you set off: we will tell you where to leave the car and your luggage.",
+      "l.flr": "Florence Airport", "l.at": "Autolinee Toscane, bus 131R", "l.psa": "Pisa Airport", "l.urb": "Siena city buses", "l.park": "Siena Parcheggi (car parks)", "l.map": "Via Fontebranda 56 on the map",
+      "city.h": "What's on in Siena", "city.p": "Exhibitions, concerts, the Palio and Strade Bianche: here is where to find up-to-date programmes, straight from the organisers.",
+      "c1": "The city's official tourism website: events, museums, guided tours", "c2.t": "City of Siena", "c2": "Notices, initiatives and the Palio calendar",
+      "c3.t": "The Palio", "c3": "On 2 July and 16 August in Piazza del Campo, with four days of trials", "c4": "The cycling race on white gravel roads, in early March, finishing in Piazza del Campo",
+      "c5.t": "Siena Cathedral", "c5": "Opening hours, tickets and the periods when the marble floor is uncovered", "c6": "The great museum complex opposite the Cathedral, with exhibitions all year round",
+      "c7": "Classical music concerts and festivals", "c8": "Ideas for day trips: Chianti, Val d'Orcia, San Gimignano",
+      "ft.floor": "first floor", "ft.times": "Times", "ft.in": "Check-in from 2:00 pm to 6:00 pm", "ft.out": "Check-out from 8:00 am to 10:30 am", "ft.lang": "We speak Italian, English and Spanish",
+      "ft.contact": "Contact", "ft.legal": "National identification code (CIN):", "ft.privacy": "This website uses no cookies and collects no personal data.",
+      "e.in": "Choose your arrival date.", "e.out": "Choose your departure date.", "e.order": "Departure must be after arrival.", "e.room": "This room sleeps 2 guests at most. Choose the Mezzanine Room for 3.",
+      "m.hello": "Hello, I would like to book at La Magnolia B&B.", "m.in": "Arrival", "m.out": "Departure", "m.guests": "Guests", "map.short": "Map", "map.go": "Get directions", "map.h": "Find us", "map.open": "Open in Google Maps", "map.apple": "Apple Maps", "bar.book": "Book", "bar.map": "Directions",
+      "m.room": "Room", "m.nights": "nights", "m.night": "night"
+    },
+    fr: {
+      "skip": "Aller au contenu", "nav.rooms": "Chambres", "nav.book": "Réserver", "nav.arrive": "Comment venir", "nav.city": "Sienne",
+      "hero.sub": "Bed & breakfast à Sienne, via Fontebranda", "hero.new": "Ouvert en décembre 2026, entièrement rénové",
+      "hero.lede": "Trois chambres neuves dans le centre historique, à 350 mètres de la Piazza del Campo. Petit-déjeuner compris.",
+      "cta.book": "Réserver sur WhatsApp",
+      "intro.big": "Au premier étage d'un immeuble de la via Fontebranda, entre la maison de sainte Catherine et la cathédrale. On franchit la porte et Sienne se visite à pied.",
+      "intro.p": "Nous avons tout rénové en 2026 : installations, salles de bains, mobilier. Chaque chambre a sa salle de bains privée, la climatisation et sa propre couleur, inspirée des murs et des faïences de la ville.",
+      "f1.t": "Petit-déjeuner compris", "f1.d": "Buffet, avec choix sans gluten", "f2.t": "Climatisation", "f2.d": "Dans chaque chambre, chaud et froid",
+      "f3.t": "Salle de bains privée", "f3.d": "Douche, produits d'accueil, sèche-cheveux", "f4.t": "Wi-Fi gratuit", "f4.d": "Dans toute la maison, et télévision en chambre",
+      "f5.t": "Adultes uniquement", "f5.d": "À partir de 18 ans. Non-fumeur, animaux non admis", "f6.t": "Vélos", "f6.d": "Location sur demande",
+      "rooms.h": "Trois chambres, chacune avec son caractère", "rooms.ask": "Demander les disponibilités",
+      "r1.t": "Chambre Mezzanine", "r1.a": "Jusqu'à 3 personnes", "r1.b": "Un lit double (140 cm) et un lit simple sur la mezzanine", "r1.c": "Vue sur la ville",
+      "r2.t": "Chambre Ville", "r2.a": "Jusqu'à 2 personnes", "r2.b": "Lit double (140 cm)", "r2.c": "Vue sur la ville",
+      "r3.t": "Chambre Cour", "r3.a": "Jusqu'à 2 personnes", "r3.b": "Lit double (140 cm)", "r3.c": "Au calme, côté cour intérieure",
+      "book.h": "Réservez en nous écrivant sur WhatsApp", "book.p1": "Choisissez vos dates et votre chambre : nous préparons le message, il ne vous reste qu'à l'envoyer. Nous répondons en personne avec les disponibilités et le prix.",
+      "book.p2": "Sans intermédiaire : vous parlez directement à ceux qui vous ouvriront la porte.",
+      "form.in": "Arrivée", "form.out": "Départ", "form.guests": "Personnes", "form.room": "Chambre", "form.any": "Sans préférence", "form.send": "Ouvrir WhatsApp avec le message",
+      "form.fine": "Arrivée de 14 h à 18 h, départ avant 10 h 30. Le formulaire n'enregistre rien : il rédige seulement le texte du message.",
+      "arr.h": "Comment venir", "arr.p": "Les horaires et les tarifs changent : nous vous renvoyons donc vers les sites officiels, toujours à jour.",
+      "a1.t": "Depuis l'aéroport de Florence", "a1.s": "Environ 75 km", "a1.p": "Depuis l'aéroport, le tramway T2 mène au centre de Florence. De la gare routière voisine de la gare Santa Maria Novella part le bus rapide 131R pour Sienne, environ une heure et quart, avec arrivée dans le centre. Le train est une autre possibilité.",
+      "a2.t": "Depuis l'aéroport de Pise", "a2.s": "Environ 150 km", "a2.p": "Depuis l'aéroport, on rejoint la gare de Pisa Centrale, puis le train pour Sienne avec changement à Empoli. À certaines périodes, il existe aussi des cars directs.",
+      "a3.t": "Depuis la gare de Sienne", "a3.s": "Environ 3,5 km", "a3.p": "La gare se trouve hors des remparts. Les bus urbains montent au centre en quelques minutes, avec des arrêts piazza del Sale, via Tozzi et piazza Gramsci ; on continue ensuite à pied. Avec des bagages, le taxi est le plus pratique.",
+      "a4.t": "Depuis la gare routière de Sienne", "a4.s": "Piazza Gramsci et via Tozzi", "a4.p": "Les cars venant de Florence et les cars longue distance arrivent piazza Gramsci, déjà dans le centre historique. De là, La Magnolia est à une dizaine de minutes à pied, en descente.",
+      "a5.t": "En voiture", "a5.s": "Centre à circulation limitée", "a5.p": "Le centre historique est une zone à circulation limitée : on n'y entre pas en voiture. Le parking le plus proche est le Santa Caterina, relié au centre par des escaliers mécaniques. Écrivez-nous avant de partir : nous vous dirons où laisser la voiture et les bagages.",
+      "l.flr": "Aéroport de Florence", "l.at": "Autolinee Toscane, bus 131R", "l.psa": "Aéroport de Pise", "l.urb": "Bus urbains de Sienne", "l.park": "Siena Parcheggi (parkings)", "l.map": "Via Fontebranda 56 sur la carte",
+      "city.h": "Que se passe-t-il à Sienne", "city.p": "Expositions, concerts, Palio et Strade Bianche : voici où trouver les programmes à jour, directement auprès des organisateurs.",
+      "c1": "Le site touristique officiel de la ville : événements, musées, visites guidées", "c2.t": "Ville de Sienne", "c2": "Avis, initiatives et calendrier du Palio",
+      "c3.t": "Le Palio", "c3": "Le 2 juillet et le 16 août sur la Piazza del Campo, avec quatre jours d'essais", "c4": "La course cycliste sur les chemins blancs, début mars, avec arrivée sur la Piazza del Campo",
+      "c5.t": "Cathédrale de Sienne", "c5": "Horaires, billets et périodes où le pavement est découvert", "c6": "Le grand ensemble muséal face à la cathédrale, avec des expositions toute l'année",
+      "c7": "Concerts et festivals de musique classique", "c8": "Idées d'excursions : Chianti, Val d'Orcia, San Gimignano",
+      "ft.floor": "premier étage", "ft.times": "Horaires", "ft.in": "Arrivée de 14 h à 18 h", "ft.out": "Départ de 8 h à 10 h 30", "ft.lang": "Nous parlons italien, anglais et espagnol",
+      "ft.contact": "Contact", "ft.legal": "Code d'identification national (CIN) :", "ft.privacy": "Ce site n'utilise aucun cookie et ne collecte aucune donnée personnelle.",
+      "e.in": "Choisissez la date d'arrivée.", "e.out": "Choisissez la date de départ.", "e.order": "Le départ doit être postérieur à l'arrivée.", "e.room": "Cette chambre accueille 2 personnes au maximum. Choisissez la Chambre Mezzanine pour 3.",
+      "m.hello": "Bonjour, je souhaite réserver à La Magnolia B&B.", "m.in": "Arrivée", "m.out": "Départ", "m.guests": "Personnes", "map.short": "Carte", "map.go": "Itinéraire", "map.h": "Nous trouver", "map.open": "Ouvrir dans Google Maps", "map.apple": "Apple Plans", "bar.book": "Réserver", "bar.map": "Itinéraire",
+      "m.room": "Chambre", "m.nights": "nuits", "m.night": "nuit"
+    },
+    de: {
+      "skip": "Zum Inhalt springen", "nav.rooms": "Zimmer", "nav.book": "Buchen", "nav.arrive": "Anreise", "nav.city": "Siena",
+      "hero.sub": "Bed & Breakfast in Siena, Via Fontebranda", "hero.new": "Eröffnet im Dezember 2026, frisch renoviert",
+      "hero.lede": "Drei neue Zimmer in der Altstadt, 350 Meter von der Piazza del Campo. Frühstück inklusive.",
+      "cta.book": "Per WhatsApp buchen",
+      "intro.big": "Im ersten Stock eines Stadthauses in der Via Fontebranda, zwischen dem Haus der heiligen Katharina und dem Dom. Tür auf, und Siena liegt Ihnen zu Fuß offen.",
+      "intro.p": "2026 haben wir alles erneuert: Technik, Bäder, Einrichtung. Jedes Zimmer hat ein eigenes Bad, eine Klimaanlage und eine eigene Farbe, die von den Mauern und Majolika-Fliesen der Stadt stammt.",
+      "f1.t": "Frühstück inklusive", "f1.d": "Buffet, auch glutenfrei", "f2.t": "Klimaanlage", "f2.d": "In jedem Zimmer, zum Heizen und Kühlen",
+      "f3.t": "Eigenes Bad", "f3.d": "Dusche, Pflegeprodukte, Haartrockner", "f4.t": "Kostenloses WLAN", "f4.d": "Im ganzen Haus, dazu ein Fernseher im Zimmer",
+      "f5.t": "Nur für Erwachsene", "f5.d": "Ab 18 Jahren. Nichtraucher, keine Haustiere", "f6.t": "Fahrräder", "f6.d": "Verleih auf Anfrage",
+      "rooms.h": "Drei Zimmer, jedes mit eigenem Charakter", "rooms.ask": "Verfügbarkeit anfragen",
+      "r1.t": "Zimmer Galerie", "r1.a": "Bis zu 3 Personen", "r1.b": "Ein französisches Doppelbett und ein Einzelbett auf der Galerie", "r1.c": "Blick auf die Stadt",
+      "r2.t": "Zimmer Stadt", "r2.a": "Bis zu 2 Personen", "r2.b": "Französisches Doppelbett", "r2.c": "Blick auf die Stadt",
+      "r3.t": "Zimmer Innenhof", "r3.a": "Bis zu 2 Personen", "r3.b": "Französisches Doppelbett", "r3.c": "Ruhig, mit Blick in den Innenhof",
+      "book.h": "Buchen Sie per WhatsApp-Nachricht", "book.p1": "Wählen Sie Daten und Zimmer: Wir bereiten die Nachricht vor, Sie müssen sie nur absenden. Wir antworten persönlich mit Verfügbarkeit und Preis.",
+      "book.p2": "Ohne Vermittler: Sie sprechen direkt mit den Menschen, die Ihnen die Tür öffnen.",
+      "form.in": "Anreise", "form.out": "Abreise", "form.guests": "Personen", "form.room": "Zimmer", "form.any": "Kein Wunsch", "form.send": "WhatsApp mit der Nachricht öffnen",
+      "form.fine": "Anreise von 14 bis 18 Uhr, Abreise bis 10:30 Uhr. Das Formular speichert nichts: Es verfasst nur den Text der Nachricht.",
+      "arr.h": "Anreise", "arr.p": "Fahrpläne und Preise ändern sich. Deshalb verweisen wir auf die offiziellen Seiten, die immer aktuell sind.",
+      "a1.t": "Vom Flughafen Florenz", "a1.s": "Etwa 75 km", "a1.p": "Vom Flughafen fährt die Straßenbahn T2 ins Zentrum von Florenz. Vom Busbahnhof neben dem Bahnhof Santa Maria Novella fährt der Schnellbus 131R in etwa eineinviertel Stunden nach Siena und hält im Zentrum. Alternativ gibt es den Zug.",
+      "a2.t": "Vom Flughafen Pisa", "a2.s": "Etwa 150 km", "a2.p": "Vom Flughafen geht es zum Bahnhof Pisa Centrale, von dort mit dem Zug nach Siena, Umstieg in Empoli. Zu manchen Zeiten fahren auch direkte Fernbusse.",
+      "a3.t": "Vom Bahnhof Siena", "a3.s": "Etwa 3,5 km", "a3.p": "Der Bahnhof liegt außerhalb der Stadtmauern. Stadtbusse fahren in wenigen Minuten hinauf ins Zentrum, mit Haltestellen an der Piazza del Sale, in der Via Tozzi und an der Piazza Gramsci; von dort geht es zu Fuß weiter. Mit Gepäck ist das Taxi am bequemsten.",
+      "a4.t": "Vom Busbahnhof Siena", "a4.s": "Piazza Gramsci und Via Tozzi", "a4.p": "Die Busse aus Florenz und die Fernbusse kommen an der Piazza Gramsci an, bereits in der Altstadt. Von dort sind es etwa zehn Minuten zu Fuß bergab bis zu La Magnolia.",
+      "a5.t": "Mit dem Auto", "a5.s": "Verkehrsbeschränkte Zone", "a5.p": "Die Altstadt ist eine verkehrsbeschränkte Zone: Mit dem Auto darf man nicht hineinfahren. Das nächste Parkhaus ist Santa Caterina, über Rolltreppen mit dem Zentrum verbunden. Schreiben Sie uns vor der Abfahrt: Wir sagen Ihnen, wo Sie Auto und Gepäck lassen können.",
+      "l.flr": "Flughafen Florenz", "l.at": "Autolinee Toscane, Bus 131R", "l.psa": "Flughafen Pisa", "l.urb": "Stadtbusse Siena", "l.park": "Siena Parcheggi (Parkhäuser)", "l.map": "Via Fontebranda 56 auf der Karte",
+      "city.h": "Was in Siena los ist", "city.p": "Ausstellungen, Konzerte, Palio und Strade Bianche: Hier finden Sie die aktuellen Programme, direkt von den Veranstaltern.",
+      "c1": "Das offizielle Tourismusportal der Stadt: Veranstaltungen, Museen, Führungen", "c2.t": "Stadt Siena", "c2": "Mitteilungen, Initiativen und der Palio-Kalender",
+      "c3.t": "Der Palio", "c3": "Am 2. Juli und am 16. August auf der Piazza del Campo, mit vier Tagen Proberennen", "c4": "Das Radrennen über weiße Schotterstraßen, Anfang März, mit Ziel auf der Piazza del Campo",
+      "c5.t": "Dom von Siena", "c5": "Öffnungszeiten, Eintrittskarten und die Zeiten, in denen der Marmorboden freiliegt", "c6": "Der große Museumskomplex gegenüber dem Dom, mit Ausstellungen das ganze Jahr",
+      "c7": "Klassische Konzerte und Festivals", "c8": "Ideen für Ausflüge: Chianti, Val d'Orcia, San Gimignano",
+      "ft.floor": "erster Stock", "ft.times": "Zeiten", "ft.in": "Anreise von 14:00 bis 18:00 Uhr", "ft.out": "Abreise von 8:00 bis 10:30 Uhr", "ft.lang": "Wir sprechen Italienisch, Englisch und Spanisch",
+      "ft.contact": "Kontakt", "ft.legal": "Nationaler Identifikationscode (CIN):", "ft.privacy": "Diese Website verwendet keine Cookies und erhebt keine personenbezogenen Daten.",
+      "e.in": "Bitte wählen Sie das Anreisedatum.", "e.out": "Bitte wählen Sie das Abreisedatum.", "e.order": "Die Abreise muss nach der Anreise liegen.", "e.room": "Dieses Zimmer bietet Platz für höchstens 2 Personen. Für 3 wählen Sie das Zimmer Galerie.",
+      "m.hello": "Guten Tag, ich möchte in La Magnolia B&B buchen.", "m.in": "Anreise", "m.out": "Abreise", "m.guests": "Personen", "map.short": "Karte", "map.go": "Route planen", "map.h": "So finden Sie uns", "map.open": "In Google Maps öffnen", "map.apple": "Apple Karten", "bar.book": "Buchen", "bar.map": "Route",
+      "m.room": "Zimmer", "m.nights": "Nächte", "m.night": "Nacht"
+    }
+  };
+  T.it = {
+    "e.in": "Scegli la data di arrivo.", "e.out": "Scegli la data di partenza.", "e.order": "La partenza deve essere dopo l'arrivo.", "e.room": "Questa camera ospita al massimo 2 persone. Per 3 scegli la Camera Soppalco.",
+    "m.hello": "Buongiorno, vorrei prenotare a La Magnolia B&B.", "m.in": "Arrivo", "m.out": "Partenza", "m.guests": "Ospiti", "m.room": "Camera", "m.nights": "notti", "m.night": "notte"
+  };
+  var TITLE = { it: "La Magnolia B&B · Siena, via Fontebranda", en: "La Magnolia B&B · Siena, Via Fontebranda", fr: "La Magnolia B&B · Sienne, via Fontebranda", de: "La Magnolia B&B · Siena, Via Fontebranda" };
+  var LOCALE = { it: "it-IT", en: "en-GB", fr: "fr-FR", de: "de-DE" };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var nodes = Array.prototype.slice.call(document.querySelectorAll("[data-i18n]"));
+  nodes.forEach(function (n) { T.it[n.getAttribute("data-i18n")] = T.it[n.getAttribute("data-i18n")] || n.textContent; });
+  var lang = "it";
+  function t(k) { return (T[lang] && T[lang][k]) || T.it[k] || ""; }
+
+  function setLang(l, remember) {
+    if (!T[l]) l = "it";
+    lang = l;
+    document.documentElement.lang = l;
+    document.title = TITLE[l];
+    nodes.forEach(function (n) { n.textContent = t(n.getAttribute("data-i18n")); });
+    document.querySelectorAll(".langs button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-lang") === l ? "true" : "false"); });
+    document.querySelectorAll("[data-href-en]").forEach(function (a) { if (!a.dataset.hrefIt) a.dataset.hrefIt = a.getAttribute("href"); a.setAttribute("href", l === "it" ? a.dataset.hrefIt : a.dataset.hrefEn); });
+    ["e-in", "e-out", "e-room"].forEach(function (id) { $(id).textContent = ""; });
+    if (remember) { try { localStorage.setItem("magnolia-lang", l); } catch (e) {} }
+  }
+  document.querySelectorAll(".langs button").forEach(function (b) { b.addEventListener("click", function () { setLang(b.getAttribute("data-lang"), true); }); });
+
+  // foto, con riquadro di riserva se l'immagine non si carica
+  document.querySelectorAll("[data-photo]").forEach(function (box) {
+    var p = PHOTOS[box.getAttribute("data-photo")]; if (!p) return;
+    box.setAttribute("data-alt", p[1]);
+    var img = new Image(); img.alt = p[1]; img.loading = box.getAttribute("data-photo") === "hero" ? "eager" : "lazy"; img.referrerPolicy = "no-referrer";
+    img.onerror = function () { box.classList.add("missing"); };
+    img.src = p[0]; box.appendChild(img);
+  });
+
+  // prenotazione via WhatsApp
+  var today = new Date(); var iso = function (d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); };
+  $("in").min = iso(today); $("out").min = iso(today);
+  $("in").addEventListener("change", function () { if ($("in").value) { var d = new Date($("in").value + "T12:00:00"); d.setDate(d.getDate() + 1); $("out").min = iso(d); if (!$("out").value || $("out").value <= $("in").value) $("out").value = iso(d); } $("e-in").textContent = ""; $("e-out").textContent = ""; });
+  $("out").addEventListener("change", function () { $("e-out").textContent = ""; });
+  $("room").addEventListener("change", function () { $("e-room").textContent = ""; });
+  $("guests").addEventListener("change", function () { $("e-room").textContent = ""; });
+  document.querySelectorAll("[data-room]").forEach(function (a) { a.addEventListener("click", function () { $("room").value = a.getAttribute("data-room"); if (a.getAttribute("data-room") !== "soppalco" && $("guests").value === "3") $("guests").value = "2"; }); });
+
+  $("form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var a = $("in").value, b = $("out").value, g = $("guests").value, r = $("room").value, ok = true;
+    $("e-in").textContent = ""; $("e-out").textContent = ""; $("e-room").textContent = "";
+    if (!a) { $("e-in").textContent = t("e.in"); ok = false; }
+    if (!b) { $("e-out").textContent = t("e.out"); ok = false; }
+    else if (a && b <= a) { $("e-out").textContent = t("e.order"); ok = false; }
+    if (g === "3" && (r === "citta" || r === "cortile")) { $("e-room").textContent = t("e.room"); ok = false; }
+    if (!ok) { var first = !a ? $("in") : (!b || b <= a) ? $("out") : $("room"); first.focus(); return; }
+    var fmt = function (s) { return new Date(s + "T12:00:00").toLocaleDateString(LOCALE[lang], { weekday: "short", day: "numeric", month: "long", year: "numeric" }); };
+    var nights = Math.round((new Date(b + "T12:00:00") - new Date(a + "T12:00:00")) / 864e5);
+    var roomName = $("room").options[$("room").selectedIndex].textContent;
+    var msg = [t("m.hello"), t("m.in") + ": " + fmt(a), t("m.out") + ": " + fmt(b) + " (" + nights + " " + t(nights === 1 ? "m.night" : "m.nights") + ")", t("m.guests") + ": " + g, t("m.room") + ": " + roomName].join("\n");
+    var num = String(CONFIG.whatsapp || "").replace(/\D/g, "");
+    window.open("https://wa.me/" + num + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  });
+
+  document.querySelectorAll("[data-style-btn]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var v = b.getAttribute("data-style-btn"); document.body.setAttribute("data-style", v);
+      document.querySelectorAll("[data-style-btn]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      try { localStorage.setItem("magnolia-stile", v); } catch (e) {}
+    });
+  });
+  try { var sv = new URLSearchParams(location.search).get("stile") || localStorage.getItem("magnolia-stile"); var sb = sv && document.querySelector('[data-style-btn="' + sv.replace(/[^abc]/g, "") + '"]'); if (sb) sb.click(); } catch (e) {}
+
+  if (CONFIG.cin) $("cin").textContent = CONFIG.cin;
+
+  var start = "it";
+  try { var q = new URLSearchParams(location.search).get("lang"); var s = localStorage.getItem("magnolia-lang"); var nav = (navigator.language || "it").slice(0, 2).toLowerCase(); start = (q && T[q]) ? q : (s && T[s]) ? s : (T[nav] ? nav : "en"); } catch (e) {}
+  setLang(start, false);
+})();
+</script>
+</body>
+</html>
