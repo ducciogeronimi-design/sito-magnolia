@@ -149,7 +149,8 @@ footer p{margin:0 0 6px}
   .top .maplink span{display:none}
 }
 .art{display:none;pointer-events:none}
-.styles{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 22px;background:#1b1b1b;color:#e9e9e9;font-size:14px}
+.styles{display:none !important}
+.styles-off{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 22px;background:#1b1b1b;color:#e9e9e9;font-size:14px}
 .styles a{font-weight:600;border:1px solid #666;color:#e9e9e9;padding:6px 12px;border-radius:999px;text-decoration:none}
 .styles button{font:inherit;font-weight:600;border:1px solid #666;background:none;color:#e9e9e9;padding:6px 12px;border-radius:999px;cursor:pointer}
 .styles button[aria-pressed="true"]{background:#fff;color:#111;border-color:#fff}
@@ -354,7 +355,7 @@ footer{background:#e2e7ee}
       <div class="route">
         <h3><span data-i18n="a3.t">Dalla stazione dei treni di Siena</span><span data-i18n="a3.s">Circa 3,5 km</span></h3>
         <div>
-          <p data-i18n="a3.p">La stazione è fuori dalle mura. Gli autobus urbani salgono in centro in pochi minuti, con fermate in piazza del Sale, via Tozzi e piazza Gramsci; da lì si prosegue a piedi. Con i bagagli il taxi è la scelta più comoda.</p>
+          <p data-i18n="a3.p">La stazione è fuori dalle mura. Gli autobus urbani salgono in centro in pochi minuti, con fermate in piazza del Sale, via Tozzi e piazza Gramsci; da lì si prosegue a piedi.</p>
           <ul class="links">
             <li><a href="https://www.at-bus.it/" rel="noopener" data-i18n="l.urb">Autobus urbani di Siena</a></li>
             <li><a href="https://www.trenitalia.com/" rel="noopener">Trenitalia</a></li>
@@ -452,7 +453,7 @@ footer{background:#e2e7ee}
       "arr.h": "Getting here", "arr.p": "Timetables and fares change, so we point you to the official websites, which are always up to date.",
       "a1.t": "From Florence airport", "a1.s": "About 75 km", "a1.p": "From the airport, tram T2 takes you to central Florence. From the bus station next to Santa Maria Novella railway station, the 131R express bus runs to Siena in about an hour and a quarter and arrives in the centre. The train is an alternative.",
       "a2.t": "From Pisa airport", "a2.s": "About 150 km", "a2.p": "From the airport, reach Pisa Centrale station, then take the train to Siena, changing at Empoli. In some periods there are direct coaches too.",
-      "a3.t": "From Siena railway station", "a3.s": "About 3.5 km", "a3.p": "The station lies outside the city walls. City buses climb to the centre in a few minutes, stopping at Piazza del Sale, Via Tozzi and Piazza Gramsci; from there you continue on foot. With luggage, a taxi is the easiest choice.",
+      "a3.t": "From Siena railway station", "a3.s": "About 3.5 km", "a3.p": "The station lies outside the city walls. City buses climb to the centre in a few minutes, stopping at Piazza del Sale, Via Tozzi and Piazza Gramsci; from there you continue on foot.",
       "a4.t": "From Siena bus station", "a4.s": "Piazza Gramsci and Via Tozzi", "a4.p": "Coaches from Florence and long-distance coaches arrive at Piazza Gramsci, already inside the historic centre. From there La Magnolia is about ten minutes on foot, downhill.",
       "a5.t": "By car", "a5.s": "Limited traffic zone", "a5.p": "The historic centre is a limited traffic zone: you cannot drive in. The nearest car park is Santa Caterina, linked to the centre by escalators. Message us before you set off: we will tell you where to leave the car and your luggage.",
       "l.flr": "Florence Airport", "l.at": "Autolinee Toscane, bus 131R", "l.psa": "Pisa Airport", "l.urb": "Siena city buses", "l.park": "Siena Parcheggi (car parks)", "l.map": "Via Fontebranda 56 on the map",
@@ -488,7 +489,7 @@ footer{background:#e2e7ee}
       "arr.h": "Comment venir", "arr.p": "Les horaires et les tarifs changent : nous vous renvoyons donc vers les sites officiels, toujours à jour.",
       "a1.t": "Depuis l'aéroport de Florence", "a1.s": "Environ 75 km", "a1.p": "Depuis l'aéroport, le tramway T2 mène au centre de Florence. De la gare routière voisine de la gare Santa Maria Novella part le bus rapide 131R pour Sienne, environ une heure et quart, avec arrivée dans le centre. Le train est une autre possibilité.",
       "a2.t": "Depuis l'aéroport de Pise", "a2.s": "Environ 150 km", "a2.p": "Depuis l'aéroport, on rejoint la gare de Pisa Centrale, puis le train pour Sienne avec changement à Empoli. À certaines périodes, il existe aussi des cars directs.",
-      "a3.t": "Depuis la gare de Sienne", "a3.s": "Environ 3,5 km", "a3.p": "La gare se trouve hors des remparts. Les bus urbains montent au centre en quelques minutes, avec des arrêts piazza del Sale, via Tozzi et piazza Gramsci ; on continue ensuite à pied. Avec des bagages, le taxi est le plus pratique.",
+      "a3.t": "Depuis la gare de Sienne", "a3.s": "Environ 3,5 km", "a3.p": "La gare se trouve hors des remparts. Les bus urbains montent au centre en quelques minutes, avec des arrêts piazza del Sale, via Tozzi et piazza Gramsci ; on continue ensuite à pied.",
       "a4.t": "Depuis la gare routière de Sienne", "a4.s": "Piazza Gramsci et via Tozzi", "a4.p": "Les cars venant de Florence et les cars longue distance arrivent piazza Gramsci, déjà dans le centre historique. De là, La Magnolia est à une dizaine de minutes à pied, en descente.",
       "a5.t": "En voiture", "a5.s": "Centre à circulation limitée", "a5.p": "Le centre historique est une zone à circulation limitée : on n'y entre pas en voiture. Le parking le plus proche est le Santa Caterina, relié au centre par des escaliers mécaniques. Écrivez-nous avant de partir : nous vous dirons où laisser la voiture et les bagages.",
       "l.flr": "Aéroport de Florence", "l.at": "Autolinee Toscane, bus 131R", "l.psa": "Aéroport de Pise", "l.urb": "Bus urbains de Sienne", "l.park": "Siena Parcheggi (parkings)", "l.map": "Via Fontebranda 56 sur la carte",
@@ -524,7 +525,7 @@ footer{background:#e2e7ee}
       "arr.h": "Anreise", "arr.p": "Fahrpläne und Preise ändern sich. Deshalb verweisen wir auf die offiziellen Seiten, die immer aktuell sind.",
       "a1.t": "Vom Flughafen Florenz", "a1.s": "Etwa 75 km", "a1.p": "Vom Flughafen fährt die Straßenbahn T2 ins Zentrum von Florenz. Vom Busbahnhof neben dem Bahnhof Santa Maria Novella fährt der Schnellbus 131R in etwa eineinviertel Stunden nach Siena und hält im Zentrum. Alternativ gibt es den Zug.",
       "a2.t": "Vom Flughafen Pisa", "a2.s": "Etwa 150 km", "a2.p": "Vom Flughafen geht es zum Bahnhof Pisa Centrale, von dort mit dem Zug nach Siena, Umstieg in Empoli. Zu manchen Zeiten fahren auch direkte Fernbusse.",
-      "a3.t": "Vom Bahnhof Siena", "a3.s": "Etwa 3,5 km", "a3.p": "Der Bahnhof liegt außerhalb der Stadtmauern. Stadtbusse fahren in wenigen Minuten hinauf ins Zentrum, mit Haltestellen an der Piazza del Sale, in der Via Tozzi und an der Piazza Gramsci; von dort geht es zu Fuß weiter. Mit Gepäck ist das Taxi am bequemsten.",
+      "a3.t": "Vom Bahnhof Siena", "a3.s": "Etwa 3,5 km", "a3.p": "Der Bahnhof liegt außerhalb der Stadtmauern. Stadtbusse fahren in wenigen Minuten hinauf ins Zentrum, mit Haltestellen an der Piazza del Sale, in der Via Tozzi und an der Piazza Gramsci; von dort geht es zu Fuß weiter.",
       "a4.t": "Vom Busbahnhof Siena", "a4.s": "Piazza Gramsci und Via Tozzi", "a4.p": "Die Busse aus Florenz und die Fernbusse kommen an der Piazza Gramsci an, bereits in der Altstadt. Von dort sind es etwa zehn Minuten zu Fuß bergab bis zu La Magnolia.",
       "a5.t": "Mit dem Auto", "a5.s": "Verkehrsbeschränkte Zone", "a5.p": "Die Altstadt ist eine verkehrsbeschränkte Zone: Mit dem Auto darf man nicht hineinfahren. Das nächste Parkhaus ist Santa Caterina, über Rolltreppen mit dem Zentrum verbunden. Schreiben Sie uns vor der Abfahrt: Wir sagen Ihnen, wo Sie Auto und Gepäck lassen können.",
       "l.flr": "Flughafen Florenz", "l.at": "Autolinee Toscane, Bus 131R", "l.psa": "Flughafen Pisa", "l.urb": "Stadtbusse Siena", "l.park": "Siena Parcheggi (Parkhäuser)", "l.map": "Via Fontebranda 56 auf der Karte",
